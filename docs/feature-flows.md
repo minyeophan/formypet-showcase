@@ -98,4 +98,4 @@ flowchart LR
 
 관련 코드: [발송 요청 할당](../examples/reminder-outbox-claim.java), [앱 표시 처리](../examples/foreground-notification.dart).
 
-[전체 구조로 돌아가기](system-architecture.md) · [화면에서 확인할 순서](review-scenarios.md)
+[화면에서 확인할 순서](review-scenarios.md)
