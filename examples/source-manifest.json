@@ -1,0 +1,77 @@
+{
+  "checkedAt": "2026-12-09",
+  "sourceScope": "formypet develop 코드의 고정된 버전에서 발췌",
+  "revision": "9c9d8c33a04298167b9ffef726366bb2de0143ac",
+  "excerpts": [
+    {
+      "file": "examples/routine-record-link.java",
+      "title": "투약 루틴 완료와 반려기록 연결",
+      "sourcePath": "backend/src/main/java/com/formypet/domain/routine/service/impl/RoutineServiceImpl.java",
+      "sourceRevision": "9c9d8c33a04298167b9ffef726366bb2de0143ac",
+      "sourceBlob": "7318dfafb7f59ce834ff7bdf9b483424b05acde5",
+      "startLine": 90,
+      "endLine": 138,
+      "excerptSha256": "c72327a0b397bd21a76944095b2b48073e56e9a3021c949d5e174c835c2507b7"
+    },
+    {
+      "file": "examples/report-create-snapshot.java",
+      "title": "리포트 생성 시점의 기록 사본 보관",
+      "sourcePath": "backend/src/main/java/com/formypet/domain/petreport/service/PetReportService.java",
+      "sourceRevision": "9c9d8c33a04298167b9ffef726366bb2de0143ac",
+      "sourceBlob": "b7bfb7173457e9169e5b0b5aa9b950a9e6f2ff3e",
+      "startLine": 30,
+      "endLine": 63,
+      "excerptSha256": "4bb945501ce996876c75248e0161e53f91d15843d2f5e22e7b64d627afdbc155"
+    },
+    {
+      "file": "examples/report-source-state.java",
+      "title": "리포트 사본과 현재 원본 상태 비교",
+      "sourcePath": "backend/src/main/java/com/formypet/domain/petreport/service/PetReportService.java",
+      "sourceRevision": "9c9d8c33a04298167b9ffef726366bb2de0143ac",
+      "sourceBlob": "b7bfb7173457e9169e5b0b5aa9b950a9e6f2ff3e",
+      "startLine": 86,
+      "endLine": 94,
+      "excerptSha256": "fd4a7909ded74c37eeb04bb3d857664c23a5d6f65bfe29bd082956579cac5da2"
+    },
+    {
+      "file": "examples/petlog-batch-photos.java",
+      "title": "페이지 단위 반려로그 사진 조회",
+      "sourcePath": "backend/src/main/java/com/formypet/domain/petlog/service/impl/PetLogServiceImpl.java",
+      "sourceRevision": "9c9d8c33a04298167b9ffef726366bb2de0143ac",
+      "sourceBlob": "a09689be4ba873a6cd91bdd93719eac093ab2b23",
+      "startLine": 51,
+      "endLine": 81,
+      "excerptSha256": "09e66a6577252d2ecfbf27d2a2f632297791a544576288c2fae35c695d17e044"
+    },
+    {
+      "file": "examples/community-page-details.java",
+      "title": "커뮤니티 사진과 투표 묶음 조회",
+      "sourcePath": "backend/src/main/java/com/formypet/domain/community/repository/query/PostProjectionRepository.java",
+      "sourceRevision": "9c9d8c33a04298167b9ffef726366bb2de0143ac",
+      "sourceBlob": "3d84ace88efc3e134766b9ee260502bb8e4befd3",
+      "startLine": 148,
+      "endLine": 177,
+      "excerptSha256": "6d3cb8dc0c40b9612e82e9fb47528358f801a6006741849fd6c5321aea252b4f"
+    },
+    {
+      "file": "examples/reminder-outbox-claim.java",
+      "title": "발송 대기 알림의 처리 작업 할당",
+      "sourcePath": "backend/src/main/java/com/formypet/domain/notification/repository/jdbc/ReminderPushOutboxCommands.java",
+      "sourceRevision": "9c9d8c33a04298167b9ffef726366bb2de0143ac",
+      "sourceBlob": "eac13f81899f0fd0c178b29f5798fd9546769a39",
+      "startLine": 46,
+      "endLine": 63,
+      "excerptSha256": "a7aaf44801e2d24d8458f7796c3aee459d7d701ad16851564bc5ce053907f462"
+    },
+    {
+      "file": "examples/foreground-notification.dart",
+      "title": "앱에서 같은 알림의 반복 표시 제한",
+      "sourcePath": "frontend/lib/services/foreground_notification_service.dart",
+      "sourceRevision": "9c9d8c33a04298167b9ffef726366bb2de0143ac",
+      "sourceBlob": "c92b735ff979b1972b03c85e0505c604a2cef287",
+      "startLine": 48,
+      "endLine": 94,
+      "excerptSha256": "0863f11dbbaec55c3d9528928424516bf428f49870f5040ad7d5b7326045806e"
+    }
+  ]
+}
